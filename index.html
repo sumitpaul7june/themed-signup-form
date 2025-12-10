@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup Form</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="main-container flex">
+        
+        <div class="left">
+            <p class="photo-credit">Photo by 
+                <a href="https://unsplash.com/@bostonpubliclibrary" target="_blank" class="credit">Boston Public Library</a> 
+                on <a href="https://unsplash.com" target="_blank" class="credit">Unsplash</a>
+            </p>
+        </div>
+
+        <div class="right flex">
+
+            <div class="descriptive-text flex">
+                <h3>
+                    Inspired by the quiet harmony of birds perched together. <br> 
+                    Signing up here is simple, peaceful, and welcoming.  
+                    
+                </h3>
+            </div>
+
+            <div class="form">
+                <h2 id="title-text">Create your account</h2>
+
+                <form class="main-form flex">
+                    
+                    <div class="left-form flex">
+                        <p class="form-div">
+                            <label for="first-name">FIRST NAME</label>
+                            <input type="text" id="first-name">
+                        </p>
+
+                        <p class="form-div">
+                            <label for="email">EMAIL</label>
+                            <input type="email" id="email">
+                        </p>
+
+                        <p class="form-div">
+                            <label for="password">PASSWORD</label>
+                            <input type="password" id="password" required>
+                        </p>
+                    </div>
+
+                    <div class="right-form flex">
+                        <p class="form-div">
+                            <label for="last-name">LAST NAME</label>
+                            <input type="text" id="last-name">
+                        </p>
+
+                        <p class="form-div">
+                            <label for="number">PHONE NUMBER</label>
+                            <input type="tel" id="number">
+                        </p>
+
+                        <p class="form-div">
+                            <label for="confirm-pass">CONFIRM PASSWORD</label>
+                            <input type="password" id="confirm-pass" required>
+                        </p>
+                    </div>
+
+                </form>
+            </div>
+
+            <div class="sign-up">
+                <button type="button">Create Account</button>
+                <div class="login-link">
+                    Already have an account? <a href="#" id="login">Log in</a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</body>
+</html>
